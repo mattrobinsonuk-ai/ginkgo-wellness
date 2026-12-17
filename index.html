@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ginkgo Wellness</title>
+<meta name="claude:search" content="A minimal one-page website for a nutrition and wellness coach with a line-drawn ginkgo leaf logo: oversized type mixing a clean sans-serif with italic serif words, small photos set inline in the headline, a five-step coaching process in ruled rows on deep green, a gold free-guide newsletter band and contact details. A modern editorial landing page for a health coach.">
+<meta name="description" content="1:1 nutrition and wellness coaching with Lye Lee in Shoreham-by-Sea and online. Feel balanced, grounded and at peace again. Book a free 30-minute discovery call.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Ginkgo Wellness","founder":"Lye Lee","url":"https://ginkgowellness.co.uk","email":"lye@ginkgowellness.co.uk","telephone":"+447700900123","areaServed":["Shoreham-by-Sea","Worthing","Brighton & Hove","Online"],"address":{"@type":"PostalAddress","addressLocality":"Shoreham-by-Sea","addressRegion":"West Sussex","addressCountry":"GB"},"sameAs":["https://instagram.com/ginkgowellness"]}</script>
+<link rel="icon" href="logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4f0e6;--ink:#17261c;--mute:#5a6157;--line:#d6d0bf;--deep:#22392a;--gold:#dcaa4e;--gold2:#e8bb62;--sea:#5d8a8a;--serif:"Instrument Serif",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:500}
+em,.it{font-family:var(--serif);font-style:italic;font-weight:400}
+.pad{padding-inline:max(4.5vw,18px)}
+.wrap{max-width:1360px;margin:0 auto}
+.label{font:italic 400 24px/1 var(--serif);color:#3d6b45;margin:0 0 28px;display:block}
+.pill{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:12px 28px;border-radius:99px;background:var(--gold);color:var(--ink);font:500 17px "Hanken Grotesk",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .2s}
+.pill:hover{background:var(--gold2);transform:translateY(-1px)}
+.pill.dark{background:var(--ink);color:var(--bg)}.pill.dark:hover{background:#2b3d30}
+:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:28px;height:84px}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark .m{height:44px;width:auto}.mark .w{height:13px;width:auto}
+@media(max-width:440px){.mark{gap:8px}.mark .m{height:34px}.mark .w{height:10px}nav .pill{padding:8px 14px;font-size:14px}header .wrap{gap:12px}}
+nav{margin-left:auto;display:flex;gap:32px;align-items:center}
+nav a:not(.pill){text-decoration:none;color:var(--mute);font-size:15px}
+nav a:not(.pill):hover{color:var(--ink)}
+nav .pill{min-height:44px;padding:8px 20px;font-size:15px}
+@media(max-width:760px){nav a:not(.pill){display:none}}
+
+/* hero */
+.hero{padding-top:clamp(40px,7vw,96px);padding-bottom:clamp(48px,7vw,96px)}
+h1{font-size:clamp(46px,11.2vw,172px);line-height:.9;letter-spacing:-.045em;text-transform:uppercase}
+h1 span{display:block}
+h1 .l2{padding-left:1.1em}
+h1 em{text-transform:none;letter-spacing:-.01em;font-size:1.08em;display:block;line-height:.95}
+.chip{display:inline-block;height:.74em;width:1.25em;vertical-align:-.02em;border-radius:.1em;overflow:hidden;background:#dfe6d2}
+.chip img{width:100%;height:100%;object-fit:cover}
+.chip svg{width:100%;height:100%;display:block}
+.hero-foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,430px);gap:32px;align-items:end;margin-top:clamp(28px,4vw,48px)}
+.hero-foot .where{color:var(--mute);margin:0}
+.hero-foot p.lede{font-size:19px;color:var(--mute);margin:0 0 24px}
+@media(max-width:820px){.hero-foot{grid-template-columns:minmax(0,1fr)}.hero-foot .where{order:2}h1 .l2{padding-left:0}}
+
+/* about */
+.about{border-top:1px solid var(--line);padding-block:clamp(56px,8vw,120px)}
+.big-it{font:italic 400 clamp(64px,13vw,210px)/.85 var(--serif);letter-spacing:-.02em;margin:0;position:relative;z-index:1}
+.about-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,88px);align-items:start;margin-top:calc(-1 * clamp(20px,4vw,64px))}
+.about-grid img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;object-position:62% 45%}
+.about-grid .txt{padding-top:clamp(40px,8vw,140px);max-width:560px}
+.about-grid .txt p{font-size:19px;margin:0 0 1em}
+.about-grid .cred{font-size:15px;color:var(--mute);border-top:1px solid var(--line);padding-top:16px;margin-top:28px}
+@media(max-width:760px){.about-grid{grid-template-columns:minmax(0,1fr);margin-top:20px}.about-grid .txt{padding-top:0}}
+
+/* process */
+.process{background:var(--deep);color:#ecebe0;padding-block:clamp(56px,8vw,120px);position:relative;overflow:hidden}
+.process .label{color:var(--gold)}
+.process h2{font-size:clamp(40px,6.4vw,96px);line-height:.95;letter-spacing:-.04em;text-transform:uppercase;max-width:14ch}
+.process h2 em{text-transform:none;letter-spacing:-.01em;color:var(--gold)}
+.process .intro{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:clamp(40px,6vw,80px)}
+.process .intro p{color:#b9c2b4;font-size:18px;margin:0}
+.rows{border-top:1px solid #3b4d40}
+.row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr) minmax(0,1.2fr);gap:24px;padding:28px 0;border-bottom:1px solid #3b4d40;align-items:baseline}
+.row h3{font:italic 400 clamp(44px,5.4vw,80px)/1 var(--serif);color:#f4f0e6}
+.row .meta{color:var(--gold);font-size:16px;line-height:1.5}
+.row p{margin:0;color:#c8cfc3}
+.process .cta{margin-top:48px;display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.process .cta span{color:#b9c2b4}
+.ghost-leaf{position:absolute;right:-6vw;top:-3vw;width:min(50vw,680px);opacity:.07;pointer-events:none}
+@media(max-width:820px){.row{grid-template-columns:minmax(0,1fr);gap:6px}.process .intro{grid-template-columns:minmax(0,1fr)}}
+
+/* guide */
+.guide{background:var(--gold);padding-block:clamp(56px,8vw,112px);overflow:hidden;position:relative}
+.guide .label{color:var(--ink)}
+.guide-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.guide h2{font-size:clamp(44px,7vw,112px);line-height:.92;letter-spacing:-.045em;text-transform:uppercase}
+.guide h2 em{text-transform:none;letter-spacing:-.01em}
+.guide p{font-size:19px;margin:0 0 22px;max-width:46ch}
+form{display:flex;flex-wrap:wrap;gap:10px}
+input{flex:1 1 220px;min-height:56px;border-radius:99px;border:1.5px solid var(--ink);background:#fff8dc;padding:0 24px;font:16px "Hanken Grotesk",sans-serif;color:var(--ink)}
+input::placeholder{color:#6b6a55}
+form .pill{min-height:56px}
+.msg{margin:14px 0 0;font-weight:500;min-height:1.5em}
+.small{font-size:14px;color:#4b4a33;margin-top:10px}
+@media(max-width:820px){.guide-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* contact + footer */
+.contact{padding-block:clamp(56px,8vw,112px) 0}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.contact h2{font-size:clamp(46px,8vw,128px);line-height:.9;letter-spacing:-.045em;text-transform:uppercase}
+.contact h2 a{text-decoration:none}
+.contact h2 a:hover em{color:#3d6b45}
+.contact h2 em{text-transform:none;letter-spacing:-.01em}
+.contact .sub{font-size:19px;color:var(--mute);max-width:46ch;margin:24px 0 0}
+dl{margin:0;display:grid;gap:0}
+dl div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+dl div:first-child{border-top:1px solid var(--line)}
+dt{color:var(--mute);font-size:15px}
+dd{margin:0;overflow-wrap:anywhere}
+dd a{text-decoration:none;border-bottom:1px solid var(--line)}dd a:hover{border-color:var(--ink)}
+.ph-note{font-size:13px;color:var(--mute);margin-top:12px}
+.giant{display:block;width:min(440px,78%);height:auto;margin:clamp(64px,9vw,128px) auto clamp(40px,5vw,64px)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;border-top:1px solid var(--line);padding:22px 0 30px;font-size:14px;color:var(--mute)}
+.foot p{margin:0;max-width:70ch}
+@media(max-width:820px){.contact-grid{grid-template-columns:minmax(0,1fr)}dl div{grid-template-columns:90px minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="pad">
+ <div class="wrap">
+  <a class="mark" href="#top"><img class="m" src="logo-mark.png" alt="" width="369" height="339"><img class="w" src="logo-word.png" alt="Ginkgo Wellness" width="679" height="51"></a>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#process">Process</a><a href="#guide">Free guide</a><a class="pill" href="#contact">Book a free call</a></nav>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero pad">
+ <div class="wrap">
+  <h1>
+   <span>Find your <span class="chip"><img src="lye.jpg" alt="" style="object-position:70% 42%"></span></span>
+   <span class="l2"><span class="chip" style="background:var(--deep)"><img src="logo-mark-light.png" alt="" style="object-fit:contain;padding:.08em"></span> balance</span>
+   <em>and your peace, again.</em>
+  </h1>
+  <div class="hero-foot">
+   <p class="where">Nutrition &amp; wellness coaching with Lye Lee<br>Shoreham-by-Sea &amp; online</p>
+   <div>
+    <p class="lede">One-to-one coaching for busy people who've lost their rhythm. Together we build simple habits around food, rest and everyday life, so you feel grounded and like yourself again.</p>
+    <a class="pill" href="#contact">Book a free discovery call <span aria-hidden="true">→</span></a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="about pad" id="about">
+ <div class="wrap">
+  <span class="label">( Meet Lye )</span>
+  <p class="big-it" aria-hidden="true">grounded.</p>
+  <div class="about-grid">
+   <img src="lye.jpg" alt="Lye Lee smiling on Shoreham beach at sunset" width="1050" height="1400" loading="lazy">
+   <div class="txt">
+    <h2 class="it" style="font-size:clamp(34px,3.6vw,52px);line-height:1.05;margin-bottom:22px">Hello, I'm Lye.</h2>
+    <p>I help people feel more balanced and grounded in their everyday lives, and find their peace again.</p>
+    <p>My approach is calm and practical: real food you enjoy, small habits that last, and room to notice what your body needs. No strict rules and no food guilt. I'll walk alongside you while things change.</p>
+    <p class="cred">Certified Health Coach, Health Coaches Academy (UKIHCA-approved course) · Shoreham-by-Sea</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="process pad" id="process">
+ <img class="ghost-leaf" src="logo-mark-light.png" alt="">
+ <div class="wrap" style="position:relative">
+  <span class="label">( The process )</span>
+  <div class="intro">
+   <h2>Five steps, <em>one at a time.</em></h2>
+   <p>Online by video or in person in Shoreham. Most clients work with me for six weeks to three months.</p>
+  </div>
+  <div class="rows" id="rows"></div>
+  <div class="cta"><a class="pill" href="#contact">Start with a free call <span aria-hidden="true">→</span></a><span>No pressure, no obligation.</span></div>
+ </div>
+</section>
+
+<section class="guide pad" id="guide">
+ <div class="wrap guide-grid">
+  <div>
+   <span class="label">( Free guide )</span>
+   <h2>The calm <em>plate.</em></h2>
+  </div>
+  <div>
+   <p>A free five-day guide to steadier energy and a quieter mind: simple meals, small rituals and one habit a day. It's yours when you join my newsletter.</p>
+   <form id="guideForm" novalidate>
+    <label for="gEmail" style="position:absolute;left:-9999px">Email address</label>
+    <input id="gEmail" name="gEmail" type="email" autocomplete="email" placeholder="Your email address" required>
+    <button class="pill dark" type="submit">Send me the guide</button>
+   </form>
+   <p class="msg" id="gMsg" role="status"></p>
+   <p class="small">Gentle emails, no spam. Unsubscribe any time.</p>
+  </div>
+ </div>
+</section>
+
+<section class="contact pad" id="contact">
+ <div class="wrap">
+  <span class="label">( Get in touch )</span>
+  <div class="contact-grid">
+   <div>
+    <h2><a href="mailto:lye@ginkgowellness.co.uk?subject=Free%20discovery%20call">Book a free <em>call</em> <span aria-hidden="true">↗</span></a></h2>
+    <p class="sub">30 relaxed minutes to talk about where you are, where you'd like to be, and whether we're a good fit. Send me a message and I'll find a time that works for you.</p>
+   </div>
+   <div>
+    <dl>
+     <div><dt>Email</dt><dd><a href="mailto:lye@ginkgowellness.co.uk">lye@ginkgowellness.co.uk</a></dd></div>
+     <div><dt>WhatsApp</dt><dd><a href="https://wa.me/447700900123">Chat on WhatsApp ↗</a></dd></div>
+     <div><dt>Phone</dt><dd><a href="tel:+447700900123">07700 900123</a></dd></div>
+     <div><dt>Instagram</dt><dd><a href="https://instagram.com/ginkgowellness">@ginkgowellness ↗</a></dd></div>
+     <div><dt>Where</dt><dd>Shoreham-by-Sea, West Sussex, and online across the UK</dd></div>
+    </dl>
+    <p class="ph-note">Phone and WhatsApp number are placeholders.</p>
+   </div>
+  </div>
+  <img class="giant" src="logo-full.png" alt="Ginkgo Wellness, nutrition and wellness coach" width="679" height="509">
+  <div class="foot">
+   <p>Health coaching supports healthy habits. It isn't a substitute for medical advice, diagnosis or treatment. If you have a medical condition, take medication or are pregnant, please speak to your GP before changing your diet.</p>
+   <p>© 2026 Ginkgo Wellness</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<script>
+{
+const steps=[
+ ['Listen','Free discovery call · 30 min','We talk about how you feel, what you would like to change and whether coaching is right for you.'],
+ ['Understand','Deep-dive session · 75 min','We look closely at your health history, routine, food, sleep and stress to see the full picture.'],
+ ['Plan','Your personal plan','A clear, realistic plan of meals, habits and priorities, built around your life and your family.'],
+ ['Practise','Fortnightly coaching','Regular sessions to review, adjust and work through whatever gets in the way, with support in between.'],
+ ['Flourish','Lasting change','You leave with habits that keep working and the confidence to carry on by yourself.']];
+document.getElementById('rows').innerHTML=steps.map(([h,m,p])=>`<div class="row"><h3>${h}</h3><span class="meta">${m}</span><p>${p}</p></div>`).join('');
+document.getElementById('guideForm').addEventListener('submit',e=>{
+ e.preventDefault();const m=document.getElementById('gMsg'),v=document.getElementById('gEmail').value;
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent='Please enter a valid email address.';return}
+ m.textContent='Thank you! (Preview: the sign-up isn\'t connected to a newsletter service yet, so nothing was sent.)';e.target.reset();
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
